@@ -1,0 +1,19 @@
+{
+  "name": "iPhone 14",
+  "category": "iPhone",
+  "category_id": "iphone",
+  "price": "₡590,000",
+  "price_value": 590000,
+  "badge": null,
+  "short_description": "Diseño moderno y alto rendimiento.",
+  "description": "El iPhone 14 mantiene el diseño elegante de Apple con excelente rendimiento y cámara dual.",
+  "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=1000",
+  "stock": 6,
+  "specs": ["Pantalla OLED 6.1\"", "128GB de almacenamiento", "Cámara dual 12MP", "Chip A15 Bionic"],
+  "reviews": "Una excelente alternativa con precio más accesible que el iPhone 15.",
+  "related": [
+    { "name": "iPhone 15", "price": "₡650,000", "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?q=80&w=1000", "href": "iphone-15.html" },
+    { "name": "Samsung Galaxy S24", "price": "₡540,000", "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?q=80&w=1000", "href": "samsung-s24.html" },
+    { "name": "Motorola Edge", "price": "₡320,000", "image": "https://images.unsplash.com/photo-1605236453806-6ff36851218e?q=80&w=1000", "href": "motorola-edge.html" }
+  ]
+}

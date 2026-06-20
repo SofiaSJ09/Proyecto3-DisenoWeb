@@ -1,0 +1,41 @@
+{
+  "page_title": "Carrito - GS Store",
+  "active_nav": "carrito",
+  "store_name": "GS Store",
+  "hero": {
+    "title": "Tu carrito de compras",
+    "subtitle": "Revisa los productos antes de finalizar tu compra."
+  },
+  "items": [
+    {
+      "name": "iPhone 15",
+      "price": "₡650,000",
+      "description": "Smartphone premium con cámara avanzada.",
+      "quantity": 1,
+      "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?q=80&w=1000"
+    },
+    {
+      "name": "Samsung Galaxy S24",
+      "price": "₡540,000",
+      "description": "Rendimiento potente y batería duradera.",
+      "quantity": 1,
+      "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?q=80&w=1000"
+    }
+  ],
+  "summary": {
+    "subtotal": "₡1,190,000",
+    "shipping": "₡5,000",
+    "total": "₡1,195,000",
+    "checkout_href": "facturacion.html"
+  },
+  "footer": {
+    "description": "Tienda virtual especializada en celulares y accesorios tecnológicos.",
+    "contact": { "email": "info@gsstore.com", "phone": "+506 8888-8888" },
+    "social_media": [
+      { "name": "Facebook", "icon": "facebook" },
+      { "name": "Instagram", "icon": "instagram" },
+      { "name": "TikTok", "icon": "tiktok" }
+    ],
+    "copyright": "© 2026 GS Store - Todos los derechos reservados"
+  }
+}

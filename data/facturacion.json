@@ -1,0 +1,39 @@
+{
+  "page_title": "Facturación - GS Store",
+  "active_nav": "carrito",
+  "store_name": "GS Store",
+  "hero": {
+    "title": "Datos de facturación",
+    "subtitle": "Completa tu información para finalizar la compra."
+  },
+  "breadcrumb": [
+    { "label": "Inicio", "href": "index.html" },
+    { "label": "Carrito", "href": "carrito.html" },
+    { "label": "Facturación", "href": null }
+  ],
+  "payment_methods": [
+    { "id": "tarjeta", "label": "Tarjeta de crédito/débito", "icon": "credit-card" },
+    { "id": "sinpe", "label": "SINPE Móvil", "icon": "mobile-screen" },
+    { "id": "efectivo", "label": "Pago contra entrega", "icon": "money-bill-wave" }
+  ],
+  "delivery_options": [
+    { "id": "express", "label": "Envío express", "desc": "24-48 horas", "price": "₡5,000" },
+    { "id": "standard", "label": "Envío estándar", "desc": "3-5 días", "price": "₡2,500" },
+    { "id": "pickup", "label": "Retiro en tienda", "desc": "Gratis", "price": "₡0" }
+  ],
+  "summary": {
+    "subtotal": "₡1,190,000",
+    "shipping": "₡5,000",
+    "total": "₡1,195,000"
+  },
+  "footer": {
+    "description": "Tienda virtual especializada en celulares y accesorios tecnológicos.",
+    "contact": { "email": "info@gsstore.com", "phone": "+506 8888-8888" },
+    "social_media": [
+      { "name": "Facebook", "icon": "facebook" },
+      { "name": "Instagram", "icon": "instagram" },
+      { "name": "TikTok", "icon": "tiktok" }
+    ],
+    "copyright": "© 2026 GS Store - Todos los derechos reservados"
+  }
+}

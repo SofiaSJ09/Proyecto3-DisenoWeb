@@ -1,0 +1,19 @@
+{
+  "name": "iPhone 15",
+  "category": "iPhone",
+  "category_id": "iphone",
+  "price": "₡650,000",
+  "price_value": 650000,
+  "badge": "Destacado",
+  "short_description": "Pantalla OLED y cámara avanzada.",
+  "description": "El iPhone 15 cuenta con pantalla OLED, procesador avanzado y una cámara de alta calidad para fotos y videos profesionales.",
+  "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?q=80&w=1000",
+  "stock": 12,
+  "specs": ["Pantalla OLED 6.1\"", "128GB de almacenamiento", "Cámara principal 48MP", "Batería de larga duración"],
+  "reviews": "Los usuarios destacan la calidad de la cámara y el excelente rendimiento del dispositivo.",
+  "related": [
+    { "name": "Samsung Galaxy S24", "price": "₡540,000", "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?q=80&w=1000", "href": "samsung-s24.html" },
+    { "name": "Xiaomi Redmi Note", "price": "₡220,000", "image": "https://images.unsplash.com/photo-1580910051074-3eb694886505?q=80&w=1000", "href": "xiaomi-redmi.html" },
+    { "name": "Google Pixel", "price": "₡430,000", "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=1000", "href": "motorola-edge.html" }
+  ]
+}

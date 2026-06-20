@@ -1,0 +1,33 @@
+{
+  "store_name": "GS Store",
+  "tagline": "Tienda virtual especializada en celulares y accesorios tecnológicos.",
+  "announcement_bar": {
+    "text": "Envío gratis en compras mayores a ₡100,000 | Garantía de 30 días",
+    "visible": true
+  },
+  "footer": {
+    "description": "Tienda virtual especializada en celulares y accesorios tecnológicos.",
+    "contact": {
+      "email": "info@gsstore.com",
+      "phone": "+506 8888-8888"
+    },
+    "social_media": [
+      { "name": "Facebook", "icon": "facebook" },
+      { "name": "Instagram", "icon": "instagram" },
+      { "name": "TikTok", "icon": "tiktok" }
+    ],
+    "copyright": "© 2026 GS Store - Todos los derechos reservados"
+  },
+  "categories": [
+    { "id": "iphone", "name": "iPhone" },
+    { "id": "samsung", "name": "Samsung" },
+    { "id": "xiaomi", "name": "Xiaomi" },
+    { "id": "motorola", "name": "Motorola" },
+    { "id": "accesorios", "name": "Accesorios" }
+  ],
+  "price_ranges": [
+    { "id": "rango1", "label": "₡100k - ₡300k" },
+    { "id": "rango2", "label": "₡300k - ₡600k" },
+    { "id": "rango3", "label": "₡600k+" }
+  ]
+}

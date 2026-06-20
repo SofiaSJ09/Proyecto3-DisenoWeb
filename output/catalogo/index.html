@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo - GS Store</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="../index.html">GS Store</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContenido">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarContenido">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="index.html">Catálogo</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../search.html">Búsqueda</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../carrito.html">Carrito</a></li>
+                    </ul>
+                    <form class="d-flex" action="../search.html">
+                        <input class="form-control me-2" type="search" placeholder="Buscar productos">
+                        <button class="btn btn-dark" type="submit">Buscar</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="bg-light py-3">
+            <div class="container">
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb mb-0">
+                        <li class="breadcrumb-item"><a href="../index.html">Inicio</a></li>
+                        <li class="breadcrumb-item active">Catálogo</li>
+                    </ol>
+                </nav>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <aside class="col-md-3 mb-4">
+                        <div class="card">
+                            <div class="card-body">
+                                <h4 class="mb-4 fw-bold">Filtros</h4>
+                                <div class="mb-4">
+                                    <h6 class="fw-bold mb-3">Categorías</h6>
+                                    <div class="form-check mb-2"><input class="form-check-input" type="checkbox" id="cat-iphone"><label class="form-check-label" for="cat-iphone">iPhone</label></div>
+                                    <div class="form-check mb-2"><input class="form-check-input" type="checkbox" id="cat-samsung"><label class="form-check-label" for="cat-samsung">Samsung</label></div>
+                                    <div class="form-check mb-2"><input class="form-check-input" type="checkbox" id="cat-xiaomi"><label class="form-check-label" for="cat-xiaomi">Xiaomi</label></div>
+                                    <div class="form-check mb-2"><input class="form-check-input" type="checkbox" id="cat-motorola"><label class="form-check-label" for="cat-motorola">Motorola</label></div>
+                                    <div class="form-check"><input class="form-check-input" type="checkbox" id="cat-accesorios"><label class="form-check-label" for="cat-accesorios">Accesorios</label></div>
+                                </div>
+                                <div class="mb-4">
+                                    <h6 class="fw-bold mb-3">Precio</h6>
+                                    <div class="form-check mb-2"><input class="form-check-input" type="radio" name="precio" id="precio1"><label class="form-check-label" for="precio1">₡100k - ₡300k</label></div>
+                                    <div class="form-check mb-2"><input class="form-check-input" type="radio" name="precio" id="precio2"><label class="form-check-label" for="precio2">₡300k - ₡600k</label></div>
+                                    <div class="form-check"><input class="form-check-input" type="radio" name="precio" id="precio3"><label class="form-check-label" for="precio3">₡600k+</label></div>
+                                </div>
+                                <div class="mb-4">
+                                    <h6 class="fw-bold mb-3">Almacenamiento</h6>
+                                    <select class="form-select">
+                                        <option selected>Seleccionar</option>
+                                        <option>128GB</option>
+                                        <option>256GB</option>
+                                        <option>512GB</option>
+                                    </select>
+                                </div>
+                                <button class="btn btn-dark w-100">Aplicar filtros</button>
+                            </div>
+                        </div>
+                    </aside>
+
+                    <div class="col-md-9">
+                        <h1 class="mb-4">Catálogo de Productos</h1>
+                        <div class="row">
+                            <div class="col-md-4 mb-4">
+                                <div class="card h-100">
+                                    <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?q=80&w=1000" class="card-img-top" alt="Audífonos Bluetooth">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Audífonos Bluetooth</h5>
+                                        <p class="card-text">Sonido de alta calidad y batería duradera.</p>
+                                        <p class="fw-bold">₡45,000</p>
+                                        <a href="audifonos-bluetooth.html" class="btn btn-dark">Ver más</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <div class="card h-100">
+                                    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=1000" class="card-img-top" alt="iPhone 14">
+                                    <div class="card-body">
+                                        <h5 class="card-title">iPhone 14</h5>
+                                        <p class="card-text">Diseño moderno y alto rendimiento.</p>
+                                        <p class="fw-bold">₡590,000</p>
+                                        <a href="iphone-14.html" class="btn btn-dark">Ver más</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <div class="card h-100">
+                                    <span class="position-absolute top-0 start-0 m-3 badge bg-dark">Destacado</span>
+                                    <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?q=80&w=1000" class="card-img-top" alt="iPhone 15">
+                                    <div class="card-body">
+                                        <h5 class="card-title">iPhone 15</h5>
+                                        <p class="card-text">Pantalla OLED y cámara avanzada.</p>
+                                        <p class="fw-bold">₡650,000</p>
+                                        <a href="iphone-15.html" class="btn btn-dark">Ver más</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <div class="card h-100">
+                                    <span class="position-absolute top-0 start-0 m-3 badge bg-dark">Popular</span>
+                                    <img src="https://images.unsplash.com/photo-1605236453806-6ff36851218e?q=80&w=1000" class="card-img-top" alt="Motorola Edge">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Motorola Edge</h5>
+                                        <p class="card-text">Potencia y excelente experiencia visual.</p>
+                                        <p class="fw-bold">₡320,000</p>
+                                        <a href="motorola-edge.html" class="btn btn-dark">Ver más</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <div class="card h-100">
+                                    <span class="position-absolute top-0 start-0 m-3 badge bg-dark">Nuevo</span>
+                                    <img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?q=80&w=1000" class="card-img-top" alt="Samsung Galaxy S24">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Samsung Galaxy S24</h5>
+                                        <p class="card-text">Excelente rendimiento y batería.</p>
+                                        <p class="fw-bold">₡540,000</p>
+                                        <a href="samsung-s24.html" class="btn btn-dark">Ver más</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <div class="card h-100">
+                                    <span class="position-absolute top-0 start-0 m-3 badge bg-dark">Oferta</span>
+                                    <img src="https://images.unsplash.com/photo-1580910051074-3eb694886505?q=80&w=1000" class="card-img-top" alt="Xiaomi Redmi Note">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Xiaomi Redmi Note</h5>
+                                        <p class="card-text">Calidad y precio en un solo dispositivo.</p>
+                                        <p class="fw-bold">₡220,000</p>
+                                        <a href="xiaomi-redmi.html" class="btn btn-dark">Ver más</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <nav class="mt-4">
+                            <ul class="pagination justify-content-center">
+                                <li class="page-item disabled"><a class="page-link">Anterior</a></li>
+                                <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                                <li class="page-item"><a class="page-link" href="#">Siguiente</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>GS Store</h5>
+                    <p>Tienda virtual especializada en celulares y accesorios tecnológicos.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Contacto</h5>
+                    <p>Email: info@gsstore.com</p>
+                    <p>Teléfono: +506 8888-8888</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Redes Sociales</h5>
+                    <p><i class="fa-brands fa-facebook"></i> Facebook</p>
+                    <p><i class="fa-brands fa-instagram"></i> Instagram</p>
+                    <p><i class="fa-brands fa-tiktok"></i> TikTok</p>
+                </div>
+            </div>
+            <div class="text-center border-top pt-3 mt-3">
+                <p class="mb-0">© 2026 GS Store - Todos los derechos reservados</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

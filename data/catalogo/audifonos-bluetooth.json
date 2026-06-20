@@ -1,0 +1,19 @@
+{
+  "name": "Audífonos Bluetooth",
+  "category": "Accesorios",
+  "category_id": "accesorios",
+  "price": "₡45,000",
+  "price_value": 45000,
+  "badge": null,
+  "short_description": "Sonido de alta calidad y batería duradera.",
+  "description": "Audífonos inalámbricos con cancelación de ruido y hasta 30 horas de batería con estuche.",
+  "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?q=80&w=1000",
+  "stock": 25,
+  "specs": ["Bluetooth 5.3", "Cancelación de ruido", "30h de batería", "Resistentes al agua IPX4"],
+  "reviews": "Excelente sonido y comodidad para uso prolongado.",
+  "related": [
+    { "name": "iPhone 15", "price": "₡650,000", "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?q=80&w=1000", "href": "iphone-15.html" },
+    { "name": "Samsung Galaxy S24", "price": "₡540,000", "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?q=80&w=1000", "href": "samsung-s24.html" },
+    { "name": "Xiaomi Redmi Note", "price": "₡220,000", "image": "https://images.unsplash.com/photo-1580910051074-3eb694886505?q=80&w=1000", "href": "xiaomi-redmi.html" }
+  ]
+}

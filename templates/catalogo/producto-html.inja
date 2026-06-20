@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ name }} - GS Store</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="../index.html">GS Store</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContenido">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarContenido">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="index.html">Catálogo</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../search.html">Búsqueda</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../carrito.html">Carrito</a></li>
+                    </ul>
+                    <form class="d-flex" action="../search.html">
+                        <input class="form-control me-2" type="search" placeholder="Buscar productos">
+                        <button class="btn btn-dark" type="submit">Buscar</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="py-3" style="background-color:#efe3f5;">
+            <div class="container">
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb mb-0">
+                        <li class="breadcrumb-item"><a href="../index.html">Inicio</a></li>
+                        <li class="breadcrumb-item"><a href="index.html">Catálogo</a></li>
+                        <li class="breadcrumb-item active">{{ name }}</li>
+                    </ol>
+                </nav>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-6 mb-4">
+                        <img src="{{ image }}" class="img-fluid product-image" alt="{{ name }}">
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card p-4 border-0 shadow-sm">
+                            <h1 class="fw-bold mb-3">{{ name }}</h1>
+                            <p class="text-muted">{{ short_description }}</p>
+                            <h2 class="fw-bold mb-4 text-primary">{{ price }}</h2>
+                            <a href="../carrito.html" class="btn btn-dark btn-lg me-2"><i class="fa-solid fa-cart-shopping"></i> Agregar al carrito</a>
+                            <button class="btn btn-outline-dark btn-lg"><i class="fa-regular fa-heart"></i> Favoritos</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="pb-5">
+            <div class="container">
+                <h2 class="mb-4">Información del producto</h2>
+                <div class="accordion" id="accordionProducto">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#descripcion">Descripción</button>
+                        </h2>
+                        <div id="descripcion" class="accordion-collapse collapse show" data-bs-parent="#accordionProducto">
+                            <div class="accordion-body">{{ description }}</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#especificaciones">Especificaciones</button>
+                        </h2>
+                        <div id="especificaciones" class="accordion-collapse collapse" data-bs-parent="#accordionProducto">
+                            <div class="accordion-body">
+                                <ul>
+                                {% for spec in specs %}
+                                    <li>{{ spec }}</li>
+                                {% endfor %}
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#opiniones">Opiniones</button>
+                        </h2>
+                        <div id="opiniones" class="accordion-collapse collapse" data-bs-parent="#accordionProducto">
+                            <div class="accordion-body">{{ reviews }}</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5" style="background-color:#f3edf7;">
+            <div class="container">
+                <h2 class="mb-5">Productos relacionados</h2>
+                <div class="row">
+                    {% for item in related %}
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <img src="{{ item.image }}" class="card-img-top" alt="{{ item.name }}">
+                            <div class="card-body">
+                                <h5 class="card-title">{{ item.name }}</h5>
+                                <p class="fw-bold">{{ item.price }}</p>
+                                <a href="{{ item.href }}" class="btn btn-dark"><i class="fa-solid fa-eye"></i> Ver más</a>
+                            </div>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>GS Store</h5>
+                    <p>Tienda virtual especializada en celulares y accesorios tecnológicos.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Contacto</h5>
+                    <p>Email: info@gsstore.com</p>
+                    <p>Teléfono: +506 8888-8888</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Redes Sociales</h5>
+                    <p><i class="fa-brands fa-facebook"></i> Facebook</p>
+                    <p><i class="fa-brands fa-instagram"></i> Instagram</p>
+                    <p><i class="fa-brands fa-tiktok"></i> TikTok</p>
+                </div>
+            </div>
+            <div class="text-center border-top pt-3 mt-3">
+                <p class="mb-0">© 2026 GS Store - Todos los derechos reservados</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

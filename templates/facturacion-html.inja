@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ page_title }}</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="index.html">{{ store_name }}</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContenido">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarContenido">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="catalogo/index.html">Catálogo</a></li>
+                        <li class="nav-item"><a class="nav-link" href="search.html">Búsqueda</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="carrito.html">Carrito</a></li>
+                    </ul>
+                    <form class="d-flex" action="search.html">
+                        <input class="form-control me-2" type="search" placeholder="Buscar productos">
+                        <button class="btn btn-dark" type="submit">Buscar</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="py-3" style="background-color:#efe3f5;">
+            <div class="container">
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb mb-0">
+                        {% for crumb in breadcrumb %}
+                        {% if crumb.href %}
+                        <li class="breadcrumb-item"><a href="{{ crumb.href }}">{{ crumb.label }}</a></li>
+                        {% else %}
+                        <li class="breadcrumb-item active">{{ crumb.label }}</li>
+                        {% endif %}
+                        {% endfor %}
+                    </ol>
+                </nav>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light">
+            <div class="container text-center">
+                <h1 class="fw-bold mb-3">{{ hero.title }}</h1>
+                <p class="lead">{{ hero.subtitle }}</p>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-lg-8">
+                        <div class="card p-4 mb-4">
+                            <h4 class="mb-4">Información personal</h4>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label">Nombre completo</label>
+                                    <input type="text" class="form-control" placeholder="Tu nombre">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Correo electrónico</label>
+                                    <input type="email" class="form-control" placeholder="correo@ejemplo.com">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Teléfono</label>
+                                    <input type="tel" class="form-control" placeholder="+506 8888-8888">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Dirección</label>
+                                    <input type="text" class="form-control" placeholder="Dirección de entrega">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card p-4 mb-4">
+                            <h4 class="mb-4">Método de pago</h4>
+                            <div class="row g-3">
+                                {% for method in payment_methods %}
+                                <div class="col-md-4">
+                                    <div class="payment-option text-center">
+                                        <i class="fa-solid fa-{{ method.icon }} fa-2x mb-2"></i>
+                                        <p class="mb-0 fw-bold">{{ method.label }}</p>
+                                    </div>
+                                </div>
+                                {% endfor %}
+                            </div>
+                        </div>
+
+                        <div class="card p-4">
+                            <h4 class="mb-4">Opciones de entrega</h4>
+                            <div class="row g-3">
+                                {% for option in delivery_options %}
+                                <div class="col-md-4">
+                                    <div class="delivery-option">
+                                        <p class="fw-bold mb-1">{{ option.label }}</p>
+                                        <span>{{ option.desc }}</span>
+                                        <p class="fw-bold mt-2 mb-0">{{ option.price }}</p>
+                                    </div>
+                                </div>
+                                {% endfor %}
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4">
+                        <div class="card resumen-compra">
+                            <div class="card-body">
+                                <h4 class="mb-4">Resumen de compra</h4>
+                                <div class="d-flex justify-content-between mb-3">
+                                    <span>Subtotal</span>
+                                    <span>{{ summary.subtotal }}</span>
+                                </div>
+                                <div class="d-flex justify-content-between mb-3">
+                                    <span>Envío</span>
+                                    <span>{{ summary.shipping }}</span>
+                                </div>
+                                <hr>
+                                <div class="d-flex justify-content-between fw-bold mb-4">
+                                    <span>Total</span>
+                                    <span>{{ summary.total }}</span>
+                                </div>
+                                <button class="btn btn-dark w-100">Confirmar pedido</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>{{ store_name }}</h5>
+                    <p>{{ footer.description }}</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Contacto</h5>
+                    <p>Email: {{ footer.contact.email }}</p>
+                    <p>Teléfono: {{ footer.contact.phone }}</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Redes Sociales</h5>
+                    {% for social in footer.social_media %}
+                    <p><i class="fa-brands fa-{{ social.icon }}"></i> {{ social.name }}</p>
+                    {% endfor %}
+                </div>
+            </div>
+            <div class="text-center border-top pt-3 mt-3">
+                <p class="mb-0">{{ footer.copyright }}</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

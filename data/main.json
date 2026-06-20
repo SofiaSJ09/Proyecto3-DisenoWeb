@@ -1,0 +1,56 @@
+{
+  "page_title": "GS Store",
+  "active_nav": "inicio",
+  "store_name": "GS Store",
+  "announcement_bar": {
+    "text": "Envío gratis en compras mayores a ₡100,000 | Garantía de 30 días",
+    "visible": true
+  },
+  "hero": {
+    "headline": "Los mejores celulares al mejor precio",
+    "subheadline": "Encuentra smartphones de las mejores marcas con ofertas increíbles.",
+    "cta": { "text": "Ver catálogo", "href": "catalogo/index.html" },
+    "image_url": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=1000"
+  },
+  "featured_products": [
+    {
+      "name": "iPhone 15",
+      "price": "₡650,000",
+      "description": "Pantalla OLED y cámara de alta calidad.",
+      "badge": "Destacado",
+      "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?q=80&w=1000",
+      "href": "catalogo/iphone-15.html"
+    },
+    {
+      "name": "Samsung Galaxy S24",
+      "price": "₡540,000",
+      "description": "Excelente rendimiento y batería duradera.",
+      "badge": "Nuevo",
+      "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?q=80&w=1000",
+      "href": "catalogo/samsung-s24.html"
+    },
+    {
+      "name": "Xiaomi Redmi Note",
+      "price": "₡220,000",
+      "description": "Gran calidad a un excelente precio.",
+      "badge": "Oferta",
+      "image": "https://images.unsplash.com/photo-1580910051074-3eb694886505?q=80&w=1000",
+      "href": "catalogo/xiaomi-redmi.html"
+    }
+  ],
+  "offers": {
+    "title": "Ofertas Especiales",
+    "description": "Aprovecha descuentos exclusivos en celulares y accesorios.",
+    "cta": { "text": "Comprar ahora", "href": "catalogo/index.html" }
+  },
+  "footer": {
+    "description": "Tienda virtual especializada en celulares y accesorios tecnológicos.",
+    "contact": { "email": "info@gsstore.com", "phone": "+506 8888-8888" },
+    "social_media": [
+      { "name": "Facebook", "icon": "facebook" },
+      { "name": "Instagram", "icon": "instagram" },
+      { "name": "TikTok", "icon": "tiktok" }
+    ],
+    "copyright": "© 2026 GS Store - Todos los derechos reservados"
+  }
+}

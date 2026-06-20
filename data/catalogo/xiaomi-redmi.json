@@ -1,0 +1,19 @@
+{
+  "name": "Xiaomi Redmi Note",
+  "category": "Xiaomi",
+  "category_id": "xiaomi",
+  "price": "₡220,000",
+  "price_value": 220000,
+  "badge": "Oferta",
+  "short_description": "Calidad y precio en un solo dispositivo.",
+  "description": "El Xiaomi Redmi Note combina gran calidad con un precio accesible, ideal para uso diario.",
+  "image": "https://images.unsplash.com/photo-1580910051074-3eb694886505?q=80&w=1000",
+  "stock": 20,
+  "specs": ["Pantalla IPS 6.67\"", "128GB de almacenamiento", "Cámara 108MP", "Batería 5000mAh"],
+  "reviews": "Muy recomendado por su relación calidad-precio.",
+  "related": [
+    { "name": "iPhone 15", "price": "₡650,000", "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?q=80&w=1000", "href": "iphone-15.html" },
+    { "name": "Samsung Galaxy S24", "price": "₡540,000", "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?q=80&w=1000", "href": "samsung-s24.html" },
+    { "name": "Motorola Edge", "price": "₡320,000", "image": "https://images.unsplash.com/photo-1605236453806-6ff36851218e?q=80&w=1000", "href": "motorola-edge.html" }
+  ]
+}

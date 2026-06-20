@@ -1,0 +1,19 @@
+{
+  "name": "Motorola Edge",
+  "category": "Motorola",
+  "category_id": "motorola",
+  "price": "₡320,000",
+  "price_value": 320000,
+  "badge": "Popular",
+  "short_description": "Potencia y excelente experiencia visual.",
+  "description": "El Motorola Edge ofrece una pantalla curva OLED y un procesador potente para multitarea.",
+  "image": "https://images.unsplash.com/photo-1605236453806-6ff36851218e?q=80&w=1000",
+  "stock": 10,
+  "specs": ["Pantalla OLED curva 6.7\"", "256GB de almacenamiento", "Cámara 50MP", "Carga turbo"],
+  "reviews": "Destaca por su pantalla y relación calidad-precio.",
+  "related": [
+    { "name": "Xiaomi Redmi Note", "price": "₡220,000", "image": "https://images.unsplash.com/photo-1580910051074-3eb694886505?q=80&w=1000", "href": "xiaomi-redmi.html" },
+    { "name": "Samsung Galaxy S24", "price": "₡540,000", "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?q=80&w=1000", "href": "samsung-s24.html" },
+    { "name": "iPhone 15", "price": "₡650,000", "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?q=80&w=1000", "href": "iphone-15.html" }
+  ]
+}

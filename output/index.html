@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GS Store</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <div class="announcement-bar text-center py-2 small" style="background-color:#5b3b5a;color:#fff;">
+        Envío gratis en compras mayores a ₡100,000 | Garantía de 30 días
+    </div>
+
+    <header>
+        <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="index.html">GS Store</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContenido">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarContenido">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="catalogo/index.html">Catálogo</a></li>
+                        <li class="nav-item"><a class="nav-link" href="search.html">Búsqueda</a></li>
+                        <li class="nav-item"><a class="nav-link" href="carrito.html">Carrito</a></li>
+                    </ul>
+                    <form class="d-flex" action="search.html">
+                        <input class="form-control me-2" type="search" placeholder="Buscar productos">
+                        <button class="btn btn-dark" type="submit">Buscar</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <h1 class="display-3 fw-bold">Los mejores celulares al mejor precio</h1>
+                        <p class="lead mt-3">Encuentra smartphones de las mejores marcas con ofertas increíbles.</p>
+                        <a href="catalogo/index.html" class="btn btn-dark btn-lg mt-3">Ver catálogo</a>
+                    </div>
+                    <div class="col-md-6 text-center">
+                        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=1000" class="img-fluid rounded" alt="Celular destacado">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <h2 class="text-center mb-5">Productos Destacados</h2>
+                <div class="row">
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <span class="position-absolute top-0 start-0 m-3 badge bg-dark">Destacado</span>
+                            <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?q=80&w=1000" class="card-img-top" alt="iPhone 15">
+                            <div class="card-body">
+                                <h5 class="card-title">iPhone 15</h5>
+                                <p class="card-text">Pantalla OLED y cámara de alta calidad.</p>
+                                <p class="fw-bold">₡650,000</p>
+                                <a href="catalogo/iphone-15.html" class="btn btn-dark"><i class="fa-solid fa-eye"></i> Ver más</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <span class="position-absolute top-0 start-0 m-3 badge bg-dark">Nuevo</span>
+                            <img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?q=80&w=1000" class="card-img-top" alt="Samsung Galaxy S24">
+                            <div class="card-body">
+                                <h5 class="card-title">Samsung Galaxy S24</h5>
+                                <p class="card-text">Excelente rendimiento y batería duradera.</p>
+                                <p class="fw-bold">₡540,000</p>
+                                <a href="catalogo/samsung-s24.html" class="btn btn-dark"><i class="fa-solid fa-eye"></i> Ver más</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <span class="position-absolute top-0 start-0 m-3 badge bg-dark">Oferta</span>
+                            <img src="https://images.unsplash.com/photo-1580910051074-3eb694886505?q=80&w=1000" class="card-img-top" alt="Xiaomi Redmi Note">
+                            <div class="card-body">
+                                <h5 class="card-title">Xiaomi Redmi Note</h5>
+                                <p class="card-text">Gran calidad a un excelente precio.</p>
+                                <p class="fw-bold">₡220,000</p>
+                                <a href="catalogo/xiaomi-redmi.html" class="btn btn-dark"><i class="fa-solid fa-eye"></i> Ver más</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light">
+            <div class="container text-center">
+                <h2 class="mb-4">Ofertas Especiales</h2>
+                <p class="lead">Aprovecha descuentos exclusivos en celulares y accesorios.</p>
+                <a href="catalogo/index.html" class="btn btn-dark mt-3">Comprar ahora</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>GS Store</h5>
+                    <p>Tienda virtual especializada en celulares y accesorios tecnológicos.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Contacto</h5>
+                    <p>Email: info@gsstore.com</p>
+                    <p>Teléfono: +506 8888-8888</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Redes Sociales</h5>
+                    <p><i class="fa-brands fa-facebook"></i> Facebook</p>
+                    <p><i class="fa-brands fa-instagram"></i> Instagram</p>
+                    <p><i class="fa-brands fa-tiktok"></i> TikTok</p>
+                </div>
+            </div>
+            <div class="text-center border-top pt-3 mt-3">
+                <p class="mb-0">© 2026 GS Store - Todos los derechos reservados</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
